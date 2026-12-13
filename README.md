@@ -122,7 +122,7 @@ python test_DCNN_LR_Large_scale_74CLS_histology_analysis_demo.py \
 
 ## Citation
 
-If you use this code, please cite the associated publication (to be added) and link to this repository.
+If you use this code, please cite the associated publication : Alom, Md Zahangir, Quynh T. Tran, and Brent A. Orr. "Learned image resizing with efficient training (LRET) facilitates improved performance of large-scale digital histopathology image classification models." Heliyon 12, no. 14 (2026). 
 
 ## License
 
